@@ -12,7 +12,9 @@ Installers for the SayMesh desktop app (early access). Download them from
 
 These early builds are not signed yet:
 
-- **Mac:** the first time you open SayMesh, Control-click it in Applications and choose Open.
+- **Mac:** if macOS says it can't verify SayMesh, open System Settings → Privacy & Security, scroll
+  down and choose **Open Anyway**. On macOS 14 and earlier you can also Control-click SayMesh in
+  Applications and choose Open.
 - **Windows:** if Windows shows "Windows protected your PC", choose More info, then Run anyway.
 
 Each release lists SHA-256 checksums.
